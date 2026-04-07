@@ -6,6 +6,7 @@ public class Stonepaperandscissors
         Scanner sc=new Scanner(System.in);
         System.out.println("Enter the no. of points");
         int p=sc.nextInt();
+        Random r =new Random();
         String ch="";int c=0,cc=0;
         System.out.println("Rules:\n**Enter\'s\'for stone");
         System.out.println("**Enter\'sc\'for scissors");
@@ -16,7 +17,7 @@ public class Stonepaperandscissors
             if(cc==p||c==p)
             break;
             ch=sc.next();
-            int chc=(int)(Math.random()*(2-0+1));
+            int chc=r.nextInt(0,2);
             if(ch.equals("s")&&chc==1)
             {
                 cc++;
