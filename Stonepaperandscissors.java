@@ -25,8 +25,8 @@ public class Stonepaperandscissors
             }
             else if(ch.equals("pa")&&chc==2)
             {
-               cc++;
-               System.out.println("sc\nComp: +1");
+                cc++;
+                System.out.println("sc\nComp: +1");
             }
             else if(ch.equals("sc")&&chc==0)
             {
